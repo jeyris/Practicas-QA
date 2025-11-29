@@ -1,0 +1,118 @@
+{
+  "empresas": "Terrabusi",
+  "ciudad_origen": "Buenos aires",
+  "direccion": "Av. siempre viva 123",
+  "correo": "terrabusi@terrabusi.com",
+  "telefono": "+54 1128371716",
+  "inauguracion": "1911-05-15",
+  "productos": [
+    {
+      "id": "1",
+      "producto": "Galletita Oreo",
+      "sabor": "Chocolate",
+      "pesos": [
+        "150gr",
+        "300gr"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "producto": "Galletita anillos",
+      "sabor": "vainilla con glass",
+      "pesos": [
+        "150gr",
+        "300gr"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "producto": "Galletita melba",
+      "sabor": "Chocolate",
+      "pesos": [
+        "150gr",
+        "300gr"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "producto": "Galletita duquesa",
+      "sabor": "vanilla",
+      "pesos": [
+        "150gr",
+        "300gr"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "producto": "Galletita melba",
+      "sabor": "Chocolate",
+      "pesos": [
+        "150gr",
+        "300gr"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "producto": "Galletita variedad",
+      "sabor": "Chocolate",
+      "pesos": [
+        "120gr",
+        "300gr"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    }
+  ]
+}

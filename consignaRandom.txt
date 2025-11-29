@@ -1,0 +1,28 @@
+Crear un codigo comenzando con algun formato elegido(json-xml),
+y traducirlo al formato que no se haya elegido.
+
+Story telling: Terrabusi
+
+Necesitamos una API el cual contenga como minimo 5 marcas asociadas a la empresa "Terrabusi". Solicitamos que los datos minimos sean los siguientes:
+
+1- Producto: valor,
+2- Sabor: valor,
+3- Peso: [Paquete chico, paquete grande],
+4- Vencimiento: valor,
+5- Tacc: valor,
+6- Precio: valor
+7- Ingredientes [ {
+     clave: valor,
+     clave: valor,
+     clave: valor
+    }
+    
+    ]
+
+Por otra parte necesitamos que de la empresa se sepa lo siguiente: 
+1: Empresa: "valor",
+2- Ciudad origen: valor,
+3- Direccion: valor,
+4- Correo: valor,
+4- Telefono: valor,
+5- Inauguracion: valor
